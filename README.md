@@ -4,5 +4,5 @@
  
   <p align="center">
   <img src="https://files.catbox.moe/snew66.png" width="200">
-<a href="https://github.com/enmitye"> kem🤍 </a>
+<a href="https://github.com/enmitye"> 🤍 </a>
   </p>
