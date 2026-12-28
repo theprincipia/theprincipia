@@ -3,6 +3,5 @@
     </p>
  
   <p align="center">
-  <img src="" width="200">
 <a href="https://github.com/enmitye"> 🤍 </a>
   </p>
